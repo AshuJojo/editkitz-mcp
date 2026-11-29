@@ -40,7 +40,7 @@ For a progress bar, `start`, `end`, `dur`, `ease` and `label` set the first bar.
 
 - **Stages** (the first bar stops part-way and carries on): `stages`, each `pause:end:seconds:easing` joined by `|`, for example `1:100:2:linear`.
 - **More bars:** `bars`, each `start:end:delay:seconds:easing:label` joined by `|`.
-- **Look:** `shape` (`bar`, `ring`, or `segmented` with `segs`), `style` (`solid`, or `gradient` ending on `fill2`), `stripes`, `glow`, and where things go (`lblpos`, `pctpos`, `width`, `x`, `y`).
+- **Look:** `shape` (`bar`, `ring`, or `segmented` with `segs`), `style` (`solid`, or `gradient` from `fill` to `fill2`; `gtype` is `linear`, `mirrored` or `radial`, `gangle` turns the first two with 0 left to right and 90 top to bottom, and `gin` reverses a radial one), `stripes`, `glow`, and where things go (`lblpos`, `pctpos`, `width`, `x`, `y`).
 - **Text and sound:** `sub` (a line under the bar), `done` and `donetext` (a message at the end), `fsound` and `dsound` (off by default). With a message or completion sound, keep `hold` at 1 second or more.
 - **Only on the page:** a logo or image beside the bar, and the user's own sounds.
 - The clip can run up to 2 minutes.
