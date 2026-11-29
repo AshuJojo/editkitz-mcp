@@ -9,7 +9,7 @@ EditKitz renders clips in the user's own browser. You cannot produce the video f
 
 1. Pick the Tool that matches the request. Each is an MCP tool from the `editkitz` server:
    - `create_film_leader_countdown`: old film countdown with grain and scratches.
-   - `create_number_counter_animation`: a number counting from one value to another.
+   - `create_number_counter_animation`: a number counting from one value to another, plain or with rolling odometer digits, with text above and below, K/M/B abbreviation and counting sounds.
    - `create_search_bar_typing_animation`: a query (or several) typed into a search bar, with key and click sounds and an optional results page.
    - `create_bar_chart_race`: bars racing over time, with rank numbers, an axis, logos, bar styles and step sounds.
    - `create_notification_popup_animation`: a phone-style notification sliding in.
@@ -26,6 +26,8 @@ For a text message chat, pass the whole conversation in the `chat` option: one l
 - Example: `<Are you there?` then `2<[v:5]` then `>[r:👍][d:1]Yes, what's up?`
 - Other options: `receipts` (Delivered then Read, on by default), `send` and `receive` (sound ids, or `off`), `look` (light, dark, blush, ocean, forest), `shape`, `frame` and `status` (phone frame and status bar).
 - The chat can run up to 5 minutes.
+
+For a number counter, `start` and `end` set the count. `anim` `roll` gives rolling odometer digits (`count` is the default). `top` and `bottom` put one line of text (up to 60 characters) above and below the number. `abbr` true shows large numbers as 1.5K or 1.2M; set `dec` to 1 as well, or 1.2M reads as 1M. `rsound` (`drum`, `ratchet`, `digital`) rolls while counting and `fsound` (`chime`, `ding`, `success`) plays as it lands; give `hold` at least 1 with a finish sound. It shows one number per clip. The user's own sounds are uploaded on the page.
 
 For a bar chart race, the link sets the look, timing and text. It carries **no data**: the page shows the user's own saved table, or sample data about video editing apps. So set `title` to match the user's subject, and tell them to add their data on the page (type it, paste it, or import CSV or Excel).
 
@@ -45,4 +47,4 @@ For a progress bar, `start`, `end`, `dur`, `ease` and `label` set the first bar.
 - **Only on the page:** a logo or image beside the bar, and the user's own sounds.
 - The clip can run up to 2 minutes.
 
-Do not promise a finished video, and do not invent options the schema does not list. Icons, images and audio that need an upload are not available through this server. For the text message chat that means pictures in messages, avatar pictures, own sounds and the audio of voice notes; for the search bar typing it means own key and click sounds; for the bar chart race, logos, the user's own step sound and music; for the progress bar, the logo and own sounds. A picture message in a link shows a stand-in, and a voice note is silent until the user uploads the audio on the page (it stays in their browser). For the film leader countdown that means a background image (one, or one per count) and the user's own audio: set the background color and the built-in sound through the options, and tell the user to open the link and upload their own image or audio on the page (it stays in their browser). The countdown also has `num`, `cross` and `circles` options to hide the big number, the crosshair and the two circles.
+Do not promise a finished video, and do not invent options the schema does not list. Icons, images and audio that need an upload are not available through this server. For the text message chat that means pictures in messages, avatar pictures, own sounds and the audio of voice notes; for the search bar typing it means own key and click sounds; for the number counter, the user's own rolling and finish sounds; for the bar chart race, logos, the user's own step sound and music; for the progress bar, the logo and own sounds. A picture message in a link shows a stand-in, and a voice note is silent until the user uploads the audio on the page (it stays in their browser). For the film leader countdown that means a background image (one, or one per count) and the user's own audio: set the background color and the built-in sound through the options, and tell the user to open the link and upload their own image or audio on the page (it stays in their browser). The countdown also has `num`, `cross` and `circles` options to hide the big number, the crosshair and the two circles.
