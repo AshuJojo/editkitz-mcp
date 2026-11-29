@@ -1,6 +1,6 @@
 ---
 name: make-clip
-description: "Make a small custom clip with EditKitz: a film leader countdown, number counter, search bar typing animation, bar chart race, notification popup or text message chat. Use when the user asks for one of these clips or an animation like them."
+description: "Make a small custom clip with EditKitz: a film leader countdown, number counter, search bar typing animation, bar chart race, notification popup, text message chat or progress bar. Use when the user asks for one of these clips or an animation like them."
 ---
 
 # Make a clip with EditKitz
@@ -14,6 +14,7 @@ EditKitz renders clips in the user's own browser. You cannot produce the video f
    - `create_bar_chart_race`: bars racing over time, with rank numbers, an axis, logos, bar styles and step sounds.
    - `create_notification_popup_animation`: a phone-style notification sliding in.
    - `create_text_message_chat_maker`: a one-on-one or group text conversation appearing bubble by bubble, with typing dots, voice notes, pictures, reactions, read receipts and sounds.
+   - `create_progress_bar_animation`: a progress or loading bar, ring or segmented bar filling over time, with stages, up to six bars, gradients, a completion message and sounds.
 2. Before calling, load that tool's input schema so you know the exact option names, types and ranges. Map every detail the user gave to an option: "a 10 second countdown with heavy grain" means `start` 10 and `grain` "high". Never call a tool with empty arguments when the user asked for anything specific, because the link would open with the defaults. Leave out only the options the user did not mention; each has a default.
 3. If the call returns an "Invalid options" error, fix the named option using the range in the message and call again.
 4. Reply with the returned link on a line of its own, or as a short markdown link such as `[Open the countdown](url)`. A long URL inside a sentence wraps in a terminal and then only part of it is clickable. Tell the user to open it, check the preview and press **Export** to download the MP4.
@@ -35,4 +36,13 @@ For a bar chart race, the link sets the look, timing and text. It carries **no d
 - **Sound:** `tick` (`off`, `tick`, `pop`, `blip`) plays each time the step changes.
 - **Only on the page:** the table itself, a color or logo for each item, seconds for a single step, the user's own step sound and music, and undo, reordering and CSV export. Negative values work in the table.
 
-Do not promise a finished video, and do not invent options the schema does not list. Icons, images and audio that need an upload are not available through this server. For the text message chat that means pictures in messages, avatar pictures, own sounds and the audio of voice notes; for the search bar typing it means own key and click sounds; for the bar chart race, logos, the user's own step sound and music. A picture message in a link shows a stand-in, and a voice note is silent until the user uploads the audio on the page (it stays in their browser). For the film leader countdown that means a background image (one, or one per count) and the user's own audio: set the background color and the built-in sound through the options, and tell the user to open the link and upload their own image or audio on the page (it stays in their browser). The countdown also has `num`, `cross` and `circles` options to hide the big number, the crosshair and the two circles.
+For a progress bar, `start`, `end`, `dur`, `ease` and `label` set the first bar.
+
+- **Stages** (the first bar stops part-way and carries on): `stages`, each `pause:end:seconds:easing` joined by `|`, for example `1:100:2:linear`.
+- **More bars:** `bars`, each `start:end:delay:seconds:easing:label` joined by `|`.
+- **Look:** `shape` (`bar`, `ring`, or `segmented` with `segs`), `style` (`solid`, or `gradient` ending on `fill2`), `stripes`, `glow`, and where things go (`lblpos`, `pctpos`, `width`, `x`, `y`).
+- **Text and sound:** `sub` (a line under the bar), `done` and `donetext` (a message at the end), `fsound` and `dsound` (off by default). With a message or completion sound, keep `hold` at 1 second or more.
+- **Only on the page:** a logo or image beside the bar, and the user's own sounds.
+- The clip can run up to 2 minutes.
+
+Do not promise a finished video, and do not invent options the schema does not list. Icons, images and audio that need an upload are not available through this server. For the text message chat that means pictures in messages, avatar pictures, own sounds and the audio of voice notes; for the search bar typing it means own key and click sounds; for the bar chart race, logos, the user's own step sound and music; for the progress bar, the logo and own sounds. A picture message in a link shows a stand-in, and a voice note is silent until the user uploads the audio on the page (it stays in their browser). For the film leader countdown that means a background image (one, or one per count) and the user's own audio: set the background color and the built-in sound through the options, and tell the user to open the link and upload their own image or audio on the page (it stays in their browser). The countdown also has `num`, `cross` and `circles` options to hide the big number, the crosshair and the two circles.
