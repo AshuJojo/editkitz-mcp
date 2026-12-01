@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.AshuJojo/editkitz-mcp",
   "title": "EditKitz",
-  "description": "Make clips (countdowns, counters, progress bars, typing, charts, popups, chats, subscribe) as links.",
+  "description": "Clips as links: countdowns, counters, bars, typing, charts, popups, chats, subscribe, name tags.",
   "websiteUrl": "https://docs.editkitz.com",
   "repository": {
     "url": "https://github.com/AshuJojo/editkitz-mcp",
     "source": "github"
   },
-  "version": "1.0.1",
+  "version": "1.0.2",
   "remotes": [
     {
       "type": "streamable-http",
