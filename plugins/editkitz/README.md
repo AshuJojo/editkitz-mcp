@@ -4,7 +4,7 @@ Make short custom clips with [EditKitz](https://editkitz.com), the free clip mak
 
 ## What you get
 
-- **The EditKitz MCP server**, a remote server at `https://editkitz.com/mcp` with one tool for each EditKitz clip maker: film leader countdown, number counter, search bar typing, bar chart race, animated line chart, notification popup, text message chat, progress bar, subscribe button animation and lower third.
+- **The EditKitz MCP server**, a remote server at `https://editkitz.com/mcp` with one tool for each EditKitz clip maker: film leader countdown, number counter, search bar typing, bar chart race, animated line chart, line chart race, notification popup, text message chat, progress bar, subscribe button animation and lower third.
 - **The `make-clip` skill**, which maps what you ask for to the right tool and its options, and returns the prefilled link.
 
 ## Install
@@ -20,4 +20,4 @@ Ask: "Make a 10 second film leader countdown with heavy grain." Claude answers w
 
 ## Privacy and limits
 
-The server only builds a link from the options Claude sends. It needs no sign-in, stores nothing and keeps no sessions. Options that need a file upload, such as custom icons, images or audio, are not available; for example, the film leader countdown's own background images and audio, the bar chart race's data, logos and music, the animated line chart's CSV or Excel import and own sounds, the progress bar's logo and own sounds, the subscribe button's profile picture and own sounds, and the lower third's logo or photo and own sound, are added on the Tool's page after you open the link. An animated line chart link carries the chart's numbers, so anyone with that link can see them. See the [privacy policy](https://editkitz.com/privacy) and the [documentation](https://docs.editkitz.com).
+The server only builds a link from the options Claude sends. It needs no sign-in, stores nothing and keeps no sessions. Options that need a file upload, such as custom icons, images or audio, are not available; for example, the film leader countdown's own background images and audio, the bar chart race's data, logos and music, the animated line chart's and the line chart race's CSV or Excel import and own sounds, the progress bar's logo and own sounds, the subscribe button's profile picture and own sounds, and the lower third's logo or photo and own sound, are added on the Tool's page after you open the link. An animated line chart or line chart race link carries the chart's numbers, so anyone with that link can see them. See the [privacy policy](https://editkitz.com/privacy) and the [documentation](https://docs.editkitz.com).
