@@ -1,6 +1,6 @@
 ---
 name: make-clip
-description: "Make a short custom clip or animation with EditKitz, such as a countdown, number counter, search bar typing, bar chart race, animated line chart, line chart race, notification popup, text message chat, progress bar, subscribe button, Instagram follow button, like and share, Reels button or handle animation, lower third name tag, text match cut, star rating or camcorder overlay. Use when the user asks for a clip like these, or any other short clip or animation, even one not listed here: EditKitz adds new ones."
+description: "Make a short custom clip or animation with EditKitz, such as a countdown, number counter, search bar typing, bar chart race, animated line chart, line chart race, notification popup, text message chat, progress bar, subscribe button, Instagram follow button, like and share, Reels button or handle animation, lower third name tag, text match cut, star rating, camcorder overlay or social media follow animation. Use when the user asks for a clip like these, or any other short clip or animation, even one not listed here: EditKitz adds new ones."
 ---
 
 # Make a clip with EditKitz
