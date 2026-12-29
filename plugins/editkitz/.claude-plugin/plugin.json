@@ -1,11 +1,11 @@
 {
   "name": "editkitz",
   "displayName": "EditKitz",
-  "version": "0.14.0",
+  "version": "0.15.0",
   "author": { "name": "EditKitz" },
   "description": "Make clips with EditKitz, the free browser clip maker: Claude prefills a Tool and gives you a link, you press Export.",
   "license": "MIT",
   "privacyPolicyUrl": "https://editkitz.com/privacy",
   "homepage": "https://docs.editkitz.com",
-  "keywords": ["mcp", "video", "clip", "countdown", "animation", "text message", "group chat", "typing", "progress bar", "loading bar", "subscribe button", "instagram", "follow button", "like and share", "reels button", "handle animation", "line chart", "line graph", "line chart race", "lower third", "name tag", "text match cut", "newspaper highlight"]
+  "keywords": ["mcp", "video", "clip", "countdown", "animation", "text message", "group chat", "typing", "progress bar", "loading bar", "subscribe button", "instagram", "follow button", "like and share", "reels button", "handle animation", "line chart", "line graph", "line chart race", "lower third", "name tag", "text match cut", "newspaper highlight", "star rating", "5 star"]
 }

@@ -4,7 +4,7 @@ Make short custom clips with [EditKitz](https://editkitz.com), the free clip mak
 
 ## What you get
 
-- **The EditKitz MCP server**, a remote server at `https://editkitz.com/mcp` with one tool for each EditKitz clip maker: film leader countdown, number counter, search bar typing, bar chart race, animated line chart, line chart race, notification popup, text message chat, progress bar, subscribe button animation, follow button, like and share, Reels button and handle animations for Instagram, lower third and text match cut.
+- **The EditKitz MCP server**, a remote server at `https://editkitz.com/mcp` with one tool for each EditKitz clip maker: film leader countdown, number counter, search bar typing, bar chart race, animated line chart, line chart race, notification popup, text message chat, progress bar, subscribe button animation, follow button, like and share, Reels button and handle animations for Instagram, lower third, text match cut and star rating.
 - **The `make-clip` skill**, which maps what you ask for to the right tool and its options, and returns the prefilled link.
 
 ## Install
