@@ -1,6 +1,6 @@
 # EditKitz MCP
 
-Make clips with [EditKitz](https://editkitz.com), the free browser clip maker, from your AI assistant. The assistant fills in a Tool (film leader countdown, number counter, search bar typing, bar chart race, animated line chart, line chart race, notification popup, text message chat, progress bar, subscribe button animation, follow button, like and share, Reels button and handle animations for Instagram, lower third, text match cut, star rating) and gives you a link; you open it and press Export. The video is rendered in your browser, with no account.
+Make clips with [EditKitz](https://editkitz.com), the free browser clip maker, from your AI assistant. The assistant fills in a Tool (film leader countdown, number counter, search bar typing, bar chart race, animated line chart, line chart race, notification popup, text message chat, progress bar, subscribe button animation, follow button, like and share, Reels button and handle animations for Instagram, lower third, text match cut, star rating, camcorder overlay) and gives you a link; you open it and press Export. The video is rendered in your browser, with no account.
 
 The MCP server is hosted by EditKitz at:
 
